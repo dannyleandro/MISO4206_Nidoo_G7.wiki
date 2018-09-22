@@ -46,9 +46,11 @@
 
 ## Priorización 
 
-|            | Disponibilidad | Confidencialidad | Latencia | Escalabilidad 
+Establecimos unas tablas de prioridades analizando qué importancia tenía cada atibuto de calidad desde el punto de vista de cada stakeholder; debate que concluyó con la siguiente calificación:
+
+|            | Latencia | Escalabilidad | Disponibilidad | Confidencialidad |
 | ---------- | -------- | ------------- | -------------- | ---------------- |
- Oferente   |     2    |       1       |       4        |           3
+ Oferente   |     2    |       1       |       4        |           3 |
  Cliente | 3 | 1 | 4 | 2 |
  DevOps | 1 | 2 | 4 | 3 |
  CTO | 1 | 4 | 3 | 2 |
@@ -56,8 +58,9 @@
  CEO | 2 | 1 | 4 | 3 |
  Total | 12 | 10 | 23 | 15 |
 
+Con los resultados de la tabla anterior ordenamos de izquierda a derecha los atributos mejor calificados y agregamos los ASR's asociados con cada uno de atributos.
 
-|            | Latencia | Escalabilidad | Disponibilidad | Confidencialidad |
+|            | Disponibilidad | Confidencialidad | Latencia | Escalabilidad |
 | ---------- | -------- | ------------- | -------------- | ---------------- |
 |   | 4 | 3 | 2 | 1 |
  Oferente   | ASR02, ASR03 | ASR01 | ASR04 |  |
@@ -66,4 +69,21 @@
  CTO | ASR11 | ASR12 |  | ASR10 |
  Director Comercial | ASR16, ASR17 |  | ASR18 |  |
  CEO | ASR14 |  | ASR13 | ASR15 |
- Total | 48 | 12 | 23 | 15 |
+ Total | 48 | 12 | 8 | 2 |
+
+Consideramos que el atributo de calidad de disponibilidad es el más prioritario para nuestro sistema con 48 puntos. Tomamos sus ASR's asociados y los evaluamos una última vez para determinar en qué grado de prioridad se desarrollarán.
+
+| ID ASR | Priodidad Stakeholder | Prioridad Arquitectos | Decisión |
+| ------ | --------------------- | --------------------- | -------- |
+| ASR02 | M | B |  |
+| ASR03 | A | B | 1 |
+| ASR05 | A | B | 2 |
+| ASR06 | A | M |  |
+| ASR07 | M | M |  |
+| ASR11 | M | B |  |
+| ASR14 | M | B |  |
+| ASR16 | A | B | 3 |
+| ASR17 | A | M |  |
+| ASR19 | M | B |  |
+| ASR20 | B | B |  |
+| ASR22 | B | B |  |
