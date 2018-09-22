@@ -19,3 +19,7 @@ El sistema debe ser desarrollado en una técnología que sea madura y no muy des
 El sistema debe estar alojado en AWS que cuenta con bases de datos, servidores tradicionales y auto-escalables.
 ### ID: RTec03
 La infraestructura tecnológica debe mantener un alto número de transacciones por minuto.
+### ID: RTec04
+Para el versionamiento del proyecto se va a utilizar github.
+### ID: RTec05
+Para el control del avance de los sprint del proyecto utilizando la metodología Scrum, se va a utilizar Taiga.
