@@ -8,4 +8,5 @@ En este modelo se puede identificar que actores interactúan con Nidoo, integrac
 En este modelo se puede establecer los componentes internos de Nidoo y cómo estos interactúan entre si. 
 ![Componente](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Componente.png)
 **Modelo despliegue general de la arquitectura** <br>
+Este modelo representa como desplegar Nidoo teniendo en cuenta los requerimientos funcionales y los atributos de calidad requeridos. Teniendo encuenta los anteriores requerimientos de calidad se escogió la arquitectura cliente . servidor para favorecer los atributos de calidad de disponibilidad y latencia.
 ![Despliegue](https://raw.githubusercontent.com/dannyleandro/MISO4206_Nidoo_G7/master/Modelos/Despliegue.jpg)
