@@ -1,6 +1,7 @@
 **Visión de arquitectura - Sprint 0**
 
 **Modelo de contexto** <br>
+En este modelo se puede identificar que actores interactúan con Nidoo, integraciones existentes, entendimiento a alto nivel del negocio.
 ![Contexto](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Contexto.png)
 **Modelo elementos del dominio** <br>
 ![Componente](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Componente.png)
