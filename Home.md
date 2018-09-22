@@ -1,4 +1,4 @@
-# Proyecto Nido
+# Proyecto Nidoo
 ## Grupo 7
 
 Esta es la wiki del proyecto de MISO4206 del grupo 7, donde se desarrolla el diseño de la arquitectura del sistema de Nidoo.
