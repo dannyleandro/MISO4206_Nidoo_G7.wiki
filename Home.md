@@ -8,7 +8,7 @@ A continuación se tienen los elementos de la visión de arquitectura del Sprint
 ### Backlog de arquitectura:
 + El listado de las historias de usuario de arquitectura se puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Historias-de-usuario-de-arquitectura)
 
-### Priorización de Atributos de calida y ASR's:
+### Priorización de Atributos de calidad y ASR's:
 + Para la priorización y la elección del atributo de calidad más importante para el proyecto se puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/ASR's-Y-Priorizaci%C3%B3n)
 
 ### Restricciones de negocio y tecnología:
