@@ -16,5 +16,3 @@ A continuación se tienen los elementos de la visión de arquitectura del Sprint
 
 ### Sobre los aspectos y compromisos del equipo:
 + El análisis de los aspectos que han funcionado y no en el equipo, se encuentra [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Trabajo-en-equipo)
-
-![Despliegue]( https://raw.githubusercontent.com/dannyleandro/MISO4206_Nidoo_G7/master/Modelos/Despliegue.jpg)
