@@ -1,0 +1,1 @@
+Visión de arquitectura - Sprint 0
