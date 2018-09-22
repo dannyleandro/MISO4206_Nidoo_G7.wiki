@@ -1,4 +1,7 @@
 ***
 Grupo 7 - 
-Integrantes:
-Carlos Mario Cáceres; Danny Leandro Hurtado; Francisco Javier Perneth; Carlos David Duarte
+<br>Integrantes:
+<br>* Carlos Mario Cáceres
+<br>* Danny Leandro Hurtado
+<br>* Francisco Javier Perneth
+<br>* Carlos David Duarte
