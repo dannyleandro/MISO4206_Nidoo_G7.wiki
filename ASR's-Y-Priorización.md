@@ -1,4 +1,4 @@
-# ASR's Y Priorización
+A continuación, presentamos las historia de usuario relevantes a la arquitectura del sistema:
 
   * ASR01 - Como oferente deberé recibir los pagos electrónicos por el arrendamiento del parqueadero cuando el sistema esté siendo atacado sin que mis datos sean comprometidos.
 
