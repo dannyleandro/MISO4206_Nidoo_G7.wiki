@@ -46,9 +46,24 @@
 
 ## Priorización 
 
-|            | Latencia | Escalabilidad | Disponibilidad | Confidencialidad 
-| ---------- | -------- | ------------- | -------------- | ----------------
+|            | Disponibilidad | Confidencialidad | Latencia | Escalabilidad 
+| ---------- | -------- | ------------- | -------------- | ---------------- |
  Oferente   |     2    |       1       |       4        |           3
- Cliente | 3 | 1 | 4 | 2
- DevOps | 1 | 2 | 4 | 3
- DevOps | 1 | 2 | 4 | 3
+ Cliente | 3 | 1 | 4 | 2 |
+ DevOps | 1 | 2 | 4 | 3 |
+ CTO | 1 | 4 | 3 | 2 |
+ Director Comercial | 3 | 1 | 4 | 2 |
+ CEO | 2 | 1 | 4 | 3 |
+ Total | 12 | 10 | 23 | 15 |
+
+
+|            | Latencia | Escalabilidad | Disponibilidad | Confidencialidad |
+| ---------- | -------- | ------------- | -------------- | ---------------- |
+|   | 4 | 3 | 2 | 1 |
+ Oferente   | ASR02, ASR03 | ASR01 | ASR04 |  |
+ Cliente | ASR05, ASR06, ASR07 | ASR08 | ASR09 |  |
+ DevOps | ASR19, ASR20, ASR22 | ASR21 |  |  |
+ CTO | ASR11 | ASR12 |  | ASR10 |
+ Director Comercial | ASR16, ASR17 |  | ASR18 |  |
+ CEO | ASR14 |  | ASR13 | ASR15 |
+ Total | 48 | 12 | 23 | 15 |
