@@ -2,6 +2,6 @@
 Grupo 7 - 
 <br>Integrantes:
 <br>* Carlos Mario Cáceres
-<br>* Danny Leandro Hurtado
+<br>* Danny Leandro Hurtado - dl.hurtado@uniandes.edu.co
 <br>* Francisco Javier Perneth
 <br>* Carlos David Duarte
