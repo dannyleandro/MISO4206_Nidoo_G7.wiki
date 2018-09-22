@@ -22,3 +22,4 @@ A continuación se tienen los elementos de la visión de arquitectura del Sprint
 
 ### Video explicativo:
 + El video explicativo de este primer sprint, se encuentra [aquí.]
+(https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Video)
