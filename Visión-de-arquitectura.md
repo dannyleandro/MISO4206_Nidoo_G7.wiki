@@ -1,5 +1,6 @@
 **Visión de arquitectura - Sprint 0**
 
+En esta sección se explica en detalle la visión general de esta primera arquitectura: <br>
 **Modelo de contexto** <br>
 En este modelo se puede identificar que actores interactúan con Nidoo, integraciones existentes, entendimiento a alto nivel del negocio y arquitectura de solución propuesta.
 ![Contexto](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Contexto.png)
