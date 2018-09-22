@@ -5,4 +5,6 @@ Modelo elementos del dominio <br>
 Modelo componente-conector <br>
 Modelo despliegue general de la arquitectura
 
-![Alt Image text](/relative/path/to/Despliegue.png?raw=true)
+
+
+![Alt Image text](MISO4206_Nidoo_G7/Modelos/Despliegue.png?raw=true)
