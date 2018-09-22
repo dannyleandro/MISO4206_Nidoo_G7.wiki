@@ -73,7 +73,7 @@ Con los resultados de la tabla anterior ordenamos de izquierda a derecha los atr
 
 Consideramos que el atributo de calidad de disponibilidad es el más prioritario para nuestro sistema con 48 puntos. Tomamos sus ASR's asociados y los evaluamos una última vez para determinar en qué grado de prioridad se desarrollarán.
 
-| ID ASR | Prioridad Stakeholder | Prioridad Arquitectos | Decisión |
+| ID ASR | Prioridad Stakeholder | Grado de dificultad Arquitectos | Decisión |
 | ------ | --------------------- | --------------------- | -------- |
 | ASR02 | M | B |  |
 | ASR03 | A | B | 1 |
