@@ -15,7 +15,7 @@ A continuación se tienen los elementos de la visión de arquitectura del Sprint
 + Las restricciones de negocio y tecnología que el equipo identificó se muestran [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Restricciones-de-Negocio-y-Tecnolog%C3%ADa)
 
 ### Sobre los aspectos y compromisos del equipo:
-+ El análisis de los aspectos que han funcionado y no en el equipo, se encuentra [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Trabajo-en-equipo)
++ El análisis de los aspectos que han funcionado y no en el equipo, se encuentra [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-0.-Trabajo-en-equipo)
 
 ### Visión de arquitectura - Sprint 0:
 + El análisis de la visión de la arquitectura del sprint 0, se encuentra [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Visión-de-arquitectura)
