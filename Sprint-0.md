@@ -6,7 +6,7 @@ Esta es la wiki del proyecto de MISO4206 del grupo 7, donde se desarrolla el dis
 A continuación se tienen los elementos de la visión de arquitectura del Sprint 0:
 
 ### Backlog de arquitectura:
-+ El listado de las historias de usuario de arquitectura se puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Historias-de-usuario-de-arquitectura)
++ El listado de las historias de usuario de arquitectura se puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-0.-Historias-de-usuario-de-arquitectura)
 
 ### Priorización de Atributos de calidad y ASR's:
 + Para la priorización y la elección del atributo de calidad más importante para el proyecto se puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/ASR's-Y-Priorizaci%C3%B3n)
