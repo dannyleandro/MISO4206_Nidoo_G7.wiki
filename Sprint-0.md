@@ -9,7 +9,7 @@ A continuación se tienen los elementos de la visión de arquitectura del Sprint
 + El listado de las historias de usuario de arquitectura se puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-0.-Historias-de-usuario-de-arquitectura)
 
 ### Priorización de Atributos de calidad y ASR's:
-+ Para la priorización y la elección del atributo de calidad más importante para el proyecto se puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/ASR's-Y-Priorizaci%C3%B3n)
++ Para la priorización y la elección del atributo de calidad más importante para el proyecto se puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-0.-ASR's-Y-Priorizaci%C3%B3n)
 
 ### Restricciones de negocio y tecnología:
 + Las restricciones de negocio y tecnología que el equipo identificó se muestran [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Restricciones-de-Negocio-y-Tecnolog%C3%ADa)
