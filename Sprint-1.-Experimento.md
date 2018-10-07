@@ -6,5 +6,8 @@ Priorización de eventos. Explicar el experimento, en que consiste.
 Introducción de concurrencia. Explicar el experimento, en que consiste. 
 
 ## Resultados del experimento
+publicar los resultados
 ## Análisis de resultados e impacto en la arquitectura
+Analisis. 
 ## Acciones tomadas
+Expliquen las acciones tomadas (si aplica) en la arquitectura a partir de los resultados obtenidos
