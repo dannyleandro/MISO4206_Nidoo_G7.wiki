@@ -5,7 +5,7 @@ En esta sección se explica en detalle la visión general de esta primera arquit
 En este modelo se puede identificar que actores interactúan con Nidoo, integraciones existentes, entendimiento a alto nivel del negocio y arquitectura de solución propuesta.
 ![Contexto](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Modelo_contexto.jpg)
 **Modelo elementos del dominio** <br>
-![Clase](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/ModeloDeDatos.png)
+![Clase](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/ModeloDeDatos-2.png)
 **Modelo componente-conector** <br>
 En este modelo se puede establecer los componentes internos de Nidoo y cómo estos interactúan entre si. 
 ![Componente](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Componente.png)
