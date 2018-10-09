@@ -7,12 +7,11 @@ Para este primer experimento se lanzaron peticiones http para la reserva de un p
 
 Un solo nodo:
 
-![Un nodo reserva]
-(https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Sprint%201%20experimentacion/exp%20reservar%20parqueadero%20sin%20priorizacion%20sin%20balanceo1.png)
+![Un nodo reserva](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Sprint%201%20experimentacion/exp%20reservar%20parqueadero%20sin%20priorizacion%20sin%20balanceo1.png)
 
 Con dos nodos:
 
-
+![Dos nodos reserva](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Sprint%201%20experimentacion/exp%20reservar%20parqueadero%20sin%20priorizacion%20con%20balanceo1.png)
 
 ![Priorización de eventos](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Ficha%20Priorizaci%C3%B3n%20de%20eventos.PNG)
 
