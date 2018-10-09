@@ -7,6 +7,9 @@ Para este primer experimento se lanzaron peticiones http para la reserva de un p
 
 Un solo nodo:
 
+![Un nodo reserva]
+(https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Sprint%201%20experimentacion/exp%20reservar%20parqueadero%20sin%20priorizacion%20sin%20balanceo1.png?
+
 Con dos nodos:
 
 
