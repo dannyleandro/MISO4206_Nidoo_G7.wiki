@@ -15,6 +15,10 @@ Con dos nodos:
 
 ![Priorización de eventos](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Ficha%20Priorizaci%C3%B3n%20de%20eventos.PNG)
 
+A continuación, se muestra el método de priorización con balanceo de cargas:
+
+![Priorización balanceo](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Sprint%201%20experimentacion/exp%20reservar%20parqueadero%20con%20priorizacion%20con%20balanceo1.png)
+
 ![Introducción de concurrencia](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Ficha%20introducci%C3%B3n%20de%20concurrencia.PNG)
 
 En este último experimento se puso a prueba la carga de los parqueaderos registrados en la aplicación, actualmente existen mas de 10.000, se probó esta carga en pantalla con balanceo (dos nodos) y sin balanceo, A continuación, se muestra el resultado de las pruebas:
