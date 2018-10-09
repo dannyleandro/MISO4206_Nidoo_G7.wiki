@@ -3,7 +3,13 @@ Se realizó un experimento con la finalidad de reducir incertidumbre sobre las d
 
 ![Multiples copias de computación](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Ficha%20Experimento%20multiples%20copias%20de%20computaci%C3%B3n..PNG?raw=true)
 
-Para este primer experimento se lanzaron peticiones http con el fin de 
+Para este primer experimento se lanzaron peticiones http para la reserva de un parqueadero, con el fin de medir los tiempos de respuesta de las peticiones y confirmación de la reserva, esta prueba se dividió en 2 partes, primero atender solicitudes con un solo nodo y la segunda en atender solicitudes con dos nodos mediante el balanceo de cargas (Round-Robin). A continuación, se muestra el resultado de las pruebas:
+
+Un solo nodo:
+
+Con dos nodos:
+
+
 
 ![Priorización de eventos](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Ficha%20Priorizaci%C3%B3n%20de%20eventos.PNG)
 
