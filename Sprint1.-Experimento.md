@@ -17,7 +17,7 @@ Con dos nodos:
 
 ![Introducción de concurrencia](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Ficha%20introducci%C3%B3n%20de%20concurrencia.PNG)
 
-En este último experimento se puso a prueba la carga de los parqueaderos registrados en la aplicación, 
+En este último experimento se puso a prueba la carga de los parqueaderos registrados en la aplicación, actualmente existen mas de 10.000, se probó esta carga en pantalla con balanceo (dos nodos) y sin balanceo, A continuación, se muestra el resultado de las pruebas:
 
 Con balanceo:
 
