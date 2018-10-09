@@ -1,1 +1,3 @@
-El video con la explicación del Sprint 1
+El video con la explicación del Sprint
+
+https://youtu.be/odOXqCkqlr0
