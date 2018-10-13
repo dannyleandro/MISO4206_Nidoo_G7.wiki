@@ -16,7 +16,7 @@ los ASR identificados para el atributo de escalabilidad son:
 **Vista funcional**
 
 **Vista de despliegue**
-
+![Vista de despliegue](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Deploy_scaling.png)
 **vista de concurrencia**
 
 **vista de información**
