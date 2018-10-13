@@ -20,3 +20,4 @@ los ASR identificados para el atributo de escalabilidad son:
 **vista de concurrencia**
 
 **vista de información**
+![vista de informacion](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/modeloDatos-avanceSp2.png)
