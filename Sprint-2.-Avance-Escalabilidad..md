@@ -6,3 +6,12 @@ los ASR identificados para el atributo de escalabilidad son:
 **ASR11**. Como CTO, quiero que el sistema mediante balanceador de cargas, distribuya volúmenes de peticiones de reservas en las diferentes instancias de servidores. 
 
 **ASR12.** Como CTO, quiero que el sistema pase de registrar 2000 a 5000 solicitudes de reservas en ráfagas de tiempo de 30 minutos. Para cubrir los horarios picos. 
+
+## Tacticas seleccionadas
+
+
+## Vistas Refinadas
+**Vista funcional**
+**Vista de despliegue´
+****vista de concurrencia
+**vista de información**
