@@ -21,3 +21,7 @@ los ASR identificados para el atributo de escalabilidad son:
 
 **vista de información**
 ![vista de informacion](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/modeloDatos-avanceSp2.png)
+
+## Diseño de experimento
+el experimento para validar las decisiones tomadas en relación a las tácticas se describe a continuación.  
+se realizará una simulación de incremento de solicitudes de disponibilidad de parqueadero de 2000 solicitudes por minutos a 5000 realizando un comparativo entre: **versión Actual vs versión Tacticas escalabilidad aplicadas**
