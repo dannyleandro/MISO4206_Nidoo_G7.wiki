@@ -1,4 +1,4 @@
-### Identificación de ASR
+## Identificación de ASR
 los ASR identificados para el atributo de escalabilidad son: 
 
 **ASR10**. Como CTO, quiero que la aplicación atienda 5.000 usuarios concurrentemente consultado la disponibilidad de parqueaderos, dado que esta ópera en condiciones normales. 
@@ -8,7 +8,9 @@ los ASR identificados para el atributo de escalabilidad son:
 **ASR12.** Como CTO, quiero que el sistema pase de registrar 2000 a 5000 solicitudes de reservas en ráfagas de tiempo de 30 minutos. Para cubrir los horarios picos. 
 
 ## Tacticas seleccionadas
-
+* Reducir la contienda a través de replicación
+* Priorizar el procesamiento
+* Dividir y paralelizar
 
 ## Vistas Refinadas
 **Vista funcional**
