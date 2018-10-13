@@ -19,10 +19,10 @@ los ASR identificados para el atributo de escalabilidad son:
 **Vista de despliegue**
 
 ![Vista de despliegue](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Deploy_scaling.png)
-**vista de concurrencia**
+**Vista de concurrencia**
 
 ![vista de concurrencia](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Concurrencia.png)
-**vista de información**
+**Vista de información**
 
 ![vista de informacion](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/modeloDatos-avanceSp2.png)
 
