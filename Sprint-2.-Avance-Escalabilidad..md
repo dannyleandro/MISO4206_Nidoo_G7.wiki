@@ -14,7 +14,7 @@ los ASR identificados para el atributo de escalabilidad son:
 
 ## Vistas Refinadas
 **Vista funcional**
-
+![Vista funcional](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/UmlComponent%20(3).png)
 **Vista de despliegue**
 ![Vista de despliegue](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Deploy_scaling.png)
 **vista de concurrencia**
