@@ -12,6 +12,9 @@ los ASR identificados para el atributo de escalabilidad son:
 
 ## Vistas Refinadas
 **Vista funcional**
-**Vista de despliegue´
-****vista de concurrencia
+
+**Vista de despliegue**
+
+**vista de concurrencia**
+
 **vista de información**
