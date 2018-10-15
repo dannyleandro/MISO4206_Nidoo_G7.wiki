@@ -1,24 +1,17 @@
-A continuación se tienen los elementos de la visión de arquitectura del Sprint 0:
-Backlog de arquitectura:
+### Backlog de arquitectura:
++ El listado de las historias de usuario de arquitectura se puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-0.-Historias-de-usuario-de-arquitectura)
 
-    El listado de las historias de usuario de arquitectura se puede ver aquí.
+### Priorización de Atributos de calidad y ASR's:
++ Para la priorización y la elección del atributo de calidad más importante para el proyecto se puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-0.-ASR's-Y-Priorizaci%C3%B3n)
 
-Priorización de Atributos de calidad y ASR's:
+### Restricciones de negocio y tecnología:
++ Las restricciones de negocio y tecnología que el equipo identificó se muestran [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-0.-Restricciones-de-Negocio-y-Tecnolog%C3%ADa)
 
-    Para la priorización y la elección del atributo de calidad más importante para el proyecto se puede ver aquí.
+### Sobre los aspectos y compromisos del equipo:
++ El análisis de los aspectos que han funcionado y no en el equipo, se encuentra [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-0.-Trabajo-en-equipo)
 
-Restricciones de negocio y tecnología:
+### Visión de arquitectura - Sprint 0:
++ El análisis de la visión de la arquitectura del sprint 0, se encuentra [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-0.-Visi%C3%B3n-de-arquitectura)
 
-    Las restricciones de negocio y tecnología que el equipo identificó se muestran aquí.
-
-Sobre los aspectos y compromisos del equipo:
-
-    El análisis de los aspectos que han funcionado y no en el equipo, se encuentra aquí.
-
-Visión de arquitectura - Sprint 0:
-
-    El análisis de la visión de la arquitectura del sprint 0, se encuentra aquí.
-
-Video explicativo:
-
-    Video explicativo del sprint 0, se encuentra aquí.
+### Video explicativo:
++ Video explicativo del sprint 0, se encuentra [aquí.](https://youtu.be/ae8FKmqcnN0)
