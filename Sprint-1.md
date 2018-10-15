@@ -1,0 +1,24 @@
+A continuación se tienen los elementos de la visión de arquitectura del Sprint 0:
+Backlog de arquitectura:
+
+    El listado de las historias de usuario de arquitectura se puede ver aquí.
+
+Priorización de Atributos de calidad y ASR's:
+
+    Para la priorización y la elección del atributo de calidad más importante para el proyecto se puede ver aquí.
+
+Restricciones de negocio y tecnología:
+
+    Las restricciones de negocio y tecnología que el equipo identificó se muestran aquí.
+
+Sobre los aspectos y compromisos del equipo:
+
+    El análisis de los aspectos que han funcionado y no en el equipo, se encuentra aquí.
+
+Visión de arquitectura - Sprint 0:
+
+    El análisis de la visión de la arquitectura del sprint 0, se encuentra aquí.
+
+Video explicativo:
+
+    Video explicativo del sprint 0, se encuentra aquí.
