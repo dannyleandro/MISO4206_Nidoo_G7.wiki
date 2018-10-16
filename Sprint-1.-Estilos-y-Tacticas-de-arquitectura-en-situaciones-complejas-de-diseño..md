@@ -3,10 +3,10 @@
 Una decisión tomada de la vista de despliegue fue la implementación del balanceador de cargas. Este diagrama contemplaba la utilización de múltiples servidores de aplicación  y un balanceador. De igual manera con la vista de concurrencia para identificar las situaciones donde se consideraba de gran utilidad hacer uso de tácticas relacionadas mediante el huso de hilos de ejecución para atender peticiones que requieran tratarse concurrentemente para mejorar singularmente la  latencia.
 
 * Vista de contexto
-
+ 
 ![Vista de contexto](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%201/Modelo_contexto.jpg)
-
-
+  
+ 
 * [Vista Funcional](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-1.-Vista-Funcional)
 * [Vista de Despliegue](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-1.-Vista-Despliegue)
 * [Vista de información](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-1.-Vista-de-Informaci%C3%B3n)
