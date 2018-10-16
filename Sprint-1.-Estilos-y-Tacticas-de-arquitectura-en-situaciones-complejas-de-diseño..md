@@ -11,6 +11,9 @@ Para ver las diferentes vistas y como las tácticas y estilos fueron aplicadas s
      
 ![Vista de contexto](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%201/Modelo_contexto.jpg)   
    
+El sistema de Nidoo se comunica con sus clientes mediante exploradores web y aplicaciones móviles mediante mensajes utilizando el protocolo http, de igual manera, tiene comunicación con otros sistemas para manejar diferentes requerimientos como por ejemplo el sistema de pagos, de mensajería, de contabilidad, entre otros; las comunicaciones con estos sistemas externos se hace a través del mismo protocolo.
+
+
 * [Vista Funcional](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-1.-Vista-Funcional)
 * [Vista de Despliegue](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-1.-Vista-Despliegue)
 * [Vista de información](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-1.-Vista-de-Informaci%C3%B3n)
