@@ -1,1 +1,1 @@
-Link
+El video con la explicación del Sprint
