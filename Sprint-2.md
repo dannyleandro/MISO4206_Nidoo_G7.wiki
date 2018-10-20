@@ -1,5 +1,5 @@
 ## Identificación de ASR
-los ASR identificados para el atributo de escalabilidad son: 
+Para el sprint 2, el atributo de calidad que se priorizó fue el de escalabilidad, de acuerdo a eso se tienen los siguientes ASRs que se van a implementar en este sprint, en el siguiente orden de prioridad:
 
 **ASR10**. Como CTO, quiero que la aplicación atienda 5.000 usuarios concurrentemente consultado la disponibilidad de parqueaderos, dado que esta ópera en condiciones normales. 
 
