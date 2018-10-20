@@ -18,8 +18,7 @@ Para el sprint 2, el atributo de calidad que se priorizó fue el de escalabilida
 + El análisis de los aspectos que han funcionado y no en el equipo, se encuentran [aquí.]
 
 ### Video explicativo:
-+ Video explicativo del sprint 1, se encuentra [aquí.]
-(https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Video-Explicaci%C3%B3n)
++ Video explicativo del sprint 2, se encuentra [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Video-Explicaci%C3%B3n)
 
 ## Tacticas seleccionadas
 * Reducir la contienda a través de replicación. 
