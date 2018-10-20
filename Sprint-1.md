@@ -1,4 +1,4 @@
-Para el sprint 1, el atributo de calidad que se priorizó fue el de latencia, de acuerdo a eso se tienen los siguientes ASRs que se van a implementar en este sprint 0 en orden de prioridad:
+Para el sprint 1, el atributo de calidad que se priorizó fue el de latencia, de acuerdo a eso se tienen los siguientes ASRs que se van a implementar en este sprint 1 en orden de prioridad:
 
 + ASR18 – Como director comercial cuando un usuario reserve un parqueadero quiero que tenga una respuesta exitosa dado que el sistema opera normalmente esto debe suceder en menos de 3 segundos.
 + ASR13 – como CEO cuando un usuario ingrese a la página quiero que pueda ver el mapa exitosamente dado que el sistema opera normalmente esto debe suceder en menos de 2 segundos.
