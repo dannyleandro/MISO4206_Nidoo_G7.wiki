@@ -5,7 +5,22 @@ Para el sprint 2, el atributo de calidad que se priorizó fue el de escalabilida
 
 **ASR11**. Como CTO, quiero que el sistema mediante balanceador de cargas, distribuya volúmenes de peticiones de reservas en las diferentes instancias de servidores. 
 
-**ASR12.** Como CTO, quiero que el sistema pase de registrar 2000 a 5000 solicitudes de reservas en ráfagas de tiempo de 30 minutos. Para cubrir los horarios picos. 
+**ASR12.** Como CTO, quiero que el sistema pase de registrar 2000 a 5000 solicitudes de reservas en ráfagas de tiempo de 30 minutos. Para cubrir los horarios picos.
+
+### Puntos de sensibilidad de la arquitectura:
++ Las decisiones críticas de diseño las puede encontrar [aquí.]
+
+### Estilos y tácticas:
++ Los estilos y tácticas de la arquitectura explicados desde las diferentes vistas los puede encontrar [aquí.]
+
+### Experimentación:
++ Los diseños y resultados de la experimentación realizada durante el sprint las puede ver [aquí.]
+
+### Sobre los aspectos y compromisos del equipo:
++ El análisis de los aspectos que han funcionado y no en el equipo, se encuentran [aquí.]
+
+### Video explicativo:
++ Video explicativo del sprint 1, se encuentra [aquí.]
 
 ## Tacticas seleccionadas
 * Reducir la contienda a través de replicación. 
