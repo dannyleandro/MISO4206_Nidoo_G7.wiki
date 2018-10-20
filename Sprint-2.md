@@ -15,7 +15,7 @@ Para el sprint 2, el atributo de calidad que se priorizó fue el de escalabilida
 + Los diseños y resultados de la experimentación realizada durante el sprint las puede ver [aquí.]
 
 ### Sobre los aspectos y compromisos del equipo:
-+ El análisis de los aspectos que han funcionado y no en el equipo, se encuentran [aquí.]
++ El análisis de los aspectos que han funcionado y no en el equipo, se encuentran [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Trabajo-en-equipo)
 
 ### Video explicativo:
 + Video explicativo del sprint 2, se encuentra [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Video-Explicaci%C3%B3n)
