@@ -6,7 +6,7 @@ Para el sprint 2, el atributo de calidad que se priorizó fue el de escalabilida
 **ASR11**. Como CTO, quiero que el sistema pase de registrar 50 parqueaderos por segundo a 300 parqueaderos por segundo en ráfagas de 5 minutos, dado que el sistema opera en condiciones normales. 
 
 ### Puntos de sensibilidad de la arquitectura:
-+ Las decisiones críticas de diseño las puede encontrar [aquí.]
++ Las decisiones críticas de diseño las puede encontrar [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Decisiones-Cr%C3%ADticas-de-Diseño-(puntos-de-sensibilidad))
 
 ### Estilos y tácticas:
 + Los estilos y tácticas de la arquitectura explicados desde las diferentes vistas los puede encontrar [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Estilos-y-Tácticas-de-arquitectura-en-situaciones-complejas-de-diseño.)
