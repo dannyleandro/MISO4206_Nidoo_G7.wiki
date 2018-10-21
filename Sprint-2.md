@@ -24,17 +24,3 @@ Para el sprint 2, el atributo de calidad que se priorizó fue el de escalabilida
 * Reducir la contienda a través de replicación. 
 * Priorizar el procesamiento
 * Dividir y paralelizar
-
-## Vistas Refinadas
-**Vista funcional**
-
-![Vista funcional](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/UmlComponent%20(3).png)
-**Vista de despliegue**
-
-![Vista de despliegue](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Deploy_scaling.png)
-**Vista de concurrencia**
-
-![vista de concurrencia](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/Concurrencia.png)
-**Vista de información**
-
-![vista de informacion](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Modelos/modeloDatos-avanceSp2.png)
