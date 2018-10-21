@@ -11,7 +11,9 @@ Para las validaciones del experimento se utilizó loader.io el cual es un servic
 
 El prototipo de Nidoo para realizar las validaciones de los atributos de calidad es una aplicación web desarrollada en python con el framework web Django. también se hace uso de bases de datos transaccionales sobre el motor de PostgresSQL.
  
-**Experimentos sin aplicación de tacticas**
+**Experimentos sin aplicación de tácticas**
+
+Ambas pruebas consistieron con un solo servidor activo atendiendo todas las peticiones a la vez.
 
 Registro de parqueadero.
 ![Exp1](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/ExpEscalabilidad1.png)
@@ -19,8 +21,10 @@ Registro de parqueadero.
 Consulta de disponibilidad.
 ![Exp2](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/ExpEscalabilidad2.png)
 
-**Experimentos aplicando tacticas**
-una vez aplicadas las tacticas, nuevamente se realizan los experimentos con los siguiente resultados.
+**Experimentos aplicando tácticas**
+
+Ambas pruebas consistieron con un dos servidor activos atendiendo todas las peticiones a la vez, nuevamente se realizan los experimentos con los siguiente resultados.
+
 Registro de parqueaderos
 ![Registro de parqueadero](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/ExpEscalabilidad3.png?raw=true)
 Consulta de disponibilidad.
