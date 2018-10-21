@@ -3,7 +3,7 @@ Para el sprint 2, el atributo de calidad que se priorizó fue el de escalabilida
 
 **ASR10**. Como CTO, quiero que la aplicación pase de atender 1000 peticiones de consulta de disponibilidad de parqueaderos por segundo a 3000 peticiones por segundo en ráfagas de 1 minuto, dado que esta opera en condiciones normales. 
 
-**ASR11**. Como CTO, quiero que el sistema pase de registrar 50 parqueaderos por segundo a 300 parqueaderos por segundo en ráfagas de 5 minutos, dado que el sistema opera en condiciones normales. 
+**ASR11**. Como CTO, quiero que el sistema pase de registrar 50 parqueaderos por segundo a 300 parqueaderos por segundo en ráfagas de 1 minuto, dado que el sistema opera en condiciones normales. 
 
 ### Puntos de sensibilidad de la arquitectura:
 + Las decisiones críticas de diseño las puede encontrar [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Decisiones-Cr%C3%ADticas-de-Diseño-(puntos-de-sensibilidad))
