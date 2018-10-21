@@ -4,4 +4,8 @@ El experimento tiene el objetivo de validar las decisiones tomadas en relación 
 
 Se realizó la simulación de incremento de carga de trabajo, mediante el uso de la aplicación Loader, las solicitudes de disponibilidad de parqueadero pasarán de 50 solicitudes por segundo a 300 por minuto. la validación será mediante un comparativo entre: **Versión Actual vs versión Tácticas escalabilidad aplicadas**.
 
+
 ![Exp1](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/ExpEscalabilidad1.png)
+
+
+![Exp2](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/ExpEscalabilidad2.png)
