@@ -1,13 +1,15 @@
 ## Diseño de experimento
 
-El experimento tiene el objetivo de validar las decisiones tomadas en relación a las tácticas que se describe a continuación. Se realizó la simulación de incremento de carga de trabajo, mediante el uso de la aplicación Loader, para medir la capacidad de respuesta de los servicios al aumentarse un incremento de peticiones sin que se vea afectado la calidad de los servicios expuestos. La validación será mediante un comparativo entre: **Versión Actual vs versión Tácticas escalabilidad aplicadas**.
+El experimento tiene el objetivo de validar las decisiones tomadas en relación a las tácticas que se describe a continuación. Se realizó la simulación de incremento de carga de trabajo, para medir la capacidad de respuesta de los servicios al aumentarse un incremento de peticiones sin que se vea afectado la calidad de los servicios expuestos. La validación será mediante un comparativo entre: **Versión Actual vs versión Tácticas escalabilidad aplicadas**.
 
 
 **Herramientas utilizadas para experimento**
-para las validaciones del experimento se utilizó loader.io el cual es un servicio gratuito que permite realizar pruebas de carga (estrés) con alto volumen de conexiones simultaneas sobre aplicaciones web.
+
+Para las validaciones del experimento se utilizó loader.io el cual es un servicio gratuito que permite realizar pruebas de carga (estrés) con alto volumen de conexiones simultaneas sobre aplicaciones web.
 
 **Desarrollo del prototipo**  
-el prototipo de Nidoo para realizar las validaciones de los atributos de calidad es una aplicación web desarrollada en python con el framework web Django. también se hace uso de bases de datos transaccionales sobre el motor de PostgresSQL
+
+El prototipo de Nidoo para realizar las validaciones de los atributos de calidad es una aplicación web desarrollada en python con el framework web Django. también se hace uso de bases de datos transaccionales sobre el motor de PostgresSQL.
  
 **Experimentos sin aplicación de tacticas**
 
