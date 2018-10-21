@@ -1,6 +1,6 @@
 ## Diseño de experimento
 
-El experimento tiene el objetivo de validar las decisiones tomadas en relación a las tácticas que se describe a continuación. Se realizó la simulación de incremento de carga de trabajo, mediante el uso de la aplicación Loader, para medir la habilidad de los servicios al aumentarse un incremento de peticiones sin que se vea afectado la calidad de los servicios expuesto. La validación será mediante un comparativo entre: **Versión Actual vs versión Tácticas escalabilidad aplicadas**.
+El experimento tiene el objetivo de validar las decisiones tomadas en relación a las tácticas que se describe a continuación. Se realizó la simulación de incremento de carga de trabajo, mediante el uso de la aplicación Loader, para medir la capacidad de respuesta de los servicios al aumentarse un incremento de peticiones sin que se vea afectado la calidad de los servicios expuestos. La validación será mediante un comparativo entre: **Versión Actual vs versión Tácticas escalabilidad aplicadas**.
 
 
 **Herramientas utilizadas para experimento**
