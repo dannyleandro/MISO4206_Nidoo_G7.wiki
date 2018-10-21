@@ -26,6 +26,9 @@ Consulta de disponibilidad.
 Ambas pruebas consistieron con un dos servidor activos atendiendo todas las peticiones a la vez, nuevamente se realizan los experimentos con los siguiente resultados.
 
 Registro de parqueaderos
+
 ![Registro de parqueadero](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/ExpEscalabilidad3.png?raw=true)
-Consulta de disponibilidad.
+
+Consulta de disponibilidad
+
 ![Consulta de disponibilidad](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/ExpEscalabilidad4.png)
