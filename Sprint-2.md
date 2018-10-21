@@ -9,7 +9,7 @@ Para el sprint 2, el atributo de calidad que se priorizó fue el de escalabilida
 + Las decisiones críticas de diseño las puede encontrar [aquí.]
 
 ### Estilos y tácticas:
-+ Los estilos y tácticas de la arquitectura explicados desde las diferentes vistas los puede encontrar [aquí.]
++ Los estilos y tácticas de la arquitectura explicados desde las diferentes vistas los puede encontrar [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Estilos-y-Tácticas-de-arquitectura-en-situaciones-complejas-de-diseño.)
 
 ### Experimentación:
 + Los diseños y resultados de la experimentación realizada durante el sprint las puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Experimentación)
