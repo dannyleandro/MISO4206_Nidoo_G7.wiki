@@ -51,6 +51,8 @@ Siguiendo con las pruebas, se intentó probar de 500 peticiones por segundo hast
 Como prueba final, probamos de 100 a 500 peticiones por segundo durante un minuto. En este experimento podemos apreciar que encontramos nuestro punto de rodilla pues en esta gráfica se puede ver que pudimos atender la gran mayoría de peticiones en un tiempo prudente.
 
 ## Conclusiones finales
-Después de los experimentos realizados, podemos concluir que  para el primer ASR (disponibilidad de parqueaderos), con la infraestructura utilizada no logramos atender la cantidad de peticiones estimadas, por lo que si se requiere cumplir con las peticiones estimadas se recomienda a Nidoo escalar verticalmente los servidores, sobre todo el de la base de datos. Esto último no pudimos hacerlo por falta de presupuesto del equipo de arquitectura pero Nidoo si tiene el músculo financiero para hacer esto. 
+Después de los experimentos realizados, podemos concluir que  para el primer ASR (disponibilidad de parqueaderos), con la infraestructura utilizada no logramos atender la cantidad de peticiones estimadas, por lo que si se requiere cumplir con las peticiones estimadas se recomienda a Nidoo escalar verticalmente los servidores, sobre todo el de la base de datos. Esto último, no pudimos hacerlo por falta de presupuesto del equipo de arquitectura, sin embargo, nuestro cliente (Nidoo) sí tiene el músculo financiero para esto. 
 
 Caso contrario, para el segundo ASR de este sprint (registro de parqueaderos) logramos que se atendieran la cantidad de peticiones estimadas en el requerimiento utilizando la infraestructura diseñada.
+
+En cuanto a nuestra arquitectura podemos concluir que las tácticas aplicadas fueron las adecuadas sin embargo nos hizo falta presupuesto, por lo que se planea seguir utilizando estas tácticas como base para los sprints venideros.
