@@ -10,10 +10,10 @@ Para el sprint 2, el atributo de calidad que se priorizó fue el de escalabilida
 
 ### Estilos y tácticas:
 + Los estilos y tácticas de la arquitectura explicados desde las diferentes vistas los puede encontrar en cada vista:
-* [Vista Funcional](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Vista-funcional)
-* [Vista de Despliegue](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Vista-de-despliegue)
-* [Vista de Concurrencia](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Vista-de-concurrencia)
-* [Vista de Información](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Vista-de-información)
+  + [Vista Funcional](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Vista-funcional)
+  + [Vista de Despliegue](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Vista-de-despliegue)
+  + [Vista de Concurrencia](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Vista-de-concurrencia)
+  + [Vista de Información](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Vista-de-información)
 
 ### Experimentación:
 + Los diseños y resultados de la experimentación realizada durante el sprint las puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-2.-Experimentación)
