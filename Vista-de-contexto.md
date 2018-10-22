@@ -1,0 +1,3 @@
+![Vista de contexto](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%201/Modelo_contexto.jpg)   
+   
+El sistema de Nidoo se comunica con sus clientes mediante exploradores web y aplicaciones móviles mediante mensajes utilizando el protocolo http, de igual manera, tiene comunicación con otros sistemas para manejar diferentes requerimientos como por ejemplo el sistema de pagos, de mensajería, de contabilidad, entre otros; las comunicaciones con estos sistemas externos se hace a través del mismo protocolo.
