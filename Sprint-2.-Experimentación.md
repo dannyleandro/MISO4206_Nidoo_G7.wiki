@@ -19,20 +19,26 @@ Para este sprint se realizaron varios experimentos pero utilizando 2 pruebas gen
 
 Ambas pruebas consistieron con un solo servidor activo atendiendo todas las peticiones a la vez.
 
-Registro de parqueadero.
+### Registro de parqueadero.
 ![Exp1](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/ExpEscalabilidad1.png)
 
-Consulta de disponibilidad.
+### Consulta de disponibilidad.
 ![Exp2](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/ExpEscalabilidad2.png)
 
 **Experimentos aplicando tácticas**
 
 Ambas pruebas consistieron con un dos servidor activos atendiendo todas las peticiones a la vez, nuevamente se realizan los experimentos con los siguiente resultados.
 
-Registro de parqueaderos
+### Registro de parqueaderos
 
 ![Registro de parqueadero](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/RegistrarParqueaderoTacticas.png)
 
-Consulta de disponibilidad
+### Consulta de disponibilidad
 
 ![Consulta de disponibilidad](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/ExpEscalabilidad4.png)
+
+![Consulta de disponibilidad](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/DisponiblesTacticas500-2000.png)
+
+![Consulta de disponibilidad](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/DisponiblesTacticas500-1000.png)
+
+![Consulta de disponibilidad](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/DisponiblesTacticas100-500.png)
