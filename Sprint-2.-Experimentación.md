@@ -2,7 +2,6 @@
 
 El experimento tiene el objetivo de validar las decisiones tomadas en relación a las tácticas que se describe a continuación. Se realizó la simulación de incremento de carga de trabajo, para medir la capacidad de respuesta de los servicios al aumentarse un incremento de peticiones sin que se vea afectado la calidad de los servicios expuestos. La validación será mediante un comparativo entre: **Versión Actual vs versión Tácticas escalabilidad aplicadas**.
 
-
 **Herramientas utilizadas para experimento**
 
 Para las validaciones del experimento se utilizó loader.io el cual es un servicio gratuito que permite realizar pruebas de carga (estrés) con alto volumen de conexiones simultaneas sobre aplicaciones web.
@@ -11,6 +10,11 @@ Para las validaciones del experimento se utilizó loader.io el cual es un servic
 
 El prototipo de Nidoo para realizar las validaciones de los atributos de calidad es una aplicación web desarrollada en python con el framework web Django. también se hace uso de bases de datos transaccionales sobre el motor de PostgresSQL.
  
+### Propuesta de los experimentos
+Para este sprint se realizaron varios experimentos pero utilizando 2 pruebas generales cada una relacionada a un ASR:
++ La primera prueba está relacionada al primer ASR, que realmente es la consulta de los parqueaderos disponibles. Esta prueba consiste en aumentar la carga del sistema, pasar de procesar 1000 peticiones por segundo a 3000 peticiones por segundo durante un minuto en esta funcionalidad propiamente.
++ La segunda prueba corresponde al segundo ASR, que es el registro de un parqueadero por parte de un usuario. Esta prueba consiste en incrementar el número de peticiones por segundo de este servicio; hablamos de procesar 50 peticiones por segundo y aumentar este valor hasta llegar a 300 peticiones por segundo; también durante un minuto.
+
 **Experimentos sin aplicación de tácticas**
 
 Ambas pruebas consistieron con un solo servidor activo atendiendo todas las peticiones a la vez.
