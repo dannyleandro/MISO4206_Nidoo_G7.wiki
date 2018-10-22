@@ -1,5 +1,5 @@
-* [Home](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki)
-  * [Por sprints]()
++ [Home](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki)
+ + [Por sprints]()
     * [Sprint 0]()
     * [Sprint 1]()
     * [Sprint 2]()
