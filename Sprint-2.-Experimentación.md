@@ -31,7 +31,7 @@ Ambas pruebas consistieron con un dos servidor activos atendiendo todas las peti
 
 Registro de parqueaderos
 
-![Registro de parqueadero](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/ExpEscalabilidad3.png?raw=true)
+![Registro de parqueadero](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/RegistrarParqueaderoTacticas.png)
 
 Consulta de disponibilidad
 
