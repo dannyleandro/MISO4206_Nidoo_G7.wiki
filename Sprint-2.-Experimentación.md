@@ -11,13 +11,14 @@ Para las validaciones del experimento se utilizó loader.io el cual es un servic
 
 El prototipo de Nidoo para realizar las validaciones de los atributos de calidad es una aplicación web desarrollada en python con el framework web Django. también se hace uso de bases de datos transaccionales sobre el motor de PostgresSQL.
  
-## Propuesta de los experimentos
 
-### Registro de un parqueadero
+Propuesta de los experimentos
+
+Registro de un parqueadero
 
 Para este experimento se consultó el servicio de registrar un nuevo parqueadero empezando de a 50 peticiones por segundo al mismo tiempo incrementándose la cantidad de las mismas hasta 300 peticiones por segundo; este incremento se debe dar en un minuto.
 
-### Parqueaderos disponibles
+Parqueaderos disponibles
 
 Para este experimento se consultó el servicio de consultar parqueaderos disponibles, es decir los que no estén reservados, empezando de a 1000 peticiones por segundo al mismo tiempo incrementándose la cantidad de las mismas hasta 3000 peticiones por segundo; este incremento también se debe dar en un minuto.
 
