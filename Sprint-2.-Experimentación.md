@@ -21,7 +21,6 @@ Para este experimento se consultó el servicio de registrar un nuevo parqueadero
 
 Para este experimento se consultó el servicio de consultar parqueaderos disponibles, es decir los que no estén reservados, empezando de a 1000 peticiones por segundo al mismo tiempo incrementándose la cantidad de las mismas hasta 3000 peticiones por segundo; este incremento también se debe dar en un minuto.
 
-
 **Experimentos sin aplicación de tácticas**
 
 Ambas pruebas consistieron con un solo servidor activo atendiendo todas las peticiones a la vez.
