@@ -10,7 +10,7 @@ Para las validaciones del experimento se utilizó loader.io el cual es un servic
 **Desarrollo del prototipo**  
 
 El prototipo de Nidoo para realizar las validaciones de los atributos de calidad es una aplicación web desarrollada en python con el framework web Django. también se hace uso de bases de datos transaccionales sobre el motor de PostgresSQL.
-
+ 
 ## Propuesta de los experimentos
 
 ### Registro de un parqueadero
