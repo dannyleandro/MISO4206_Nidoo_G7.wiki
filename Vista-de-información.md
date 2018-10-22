@@ -1,8 +1,8 @@
 ## Modelo de datos
 
-![Modelo de datos](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%201/modeloDatos-2.png)
+![Modelo de datos](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/modeloDatos-avanceSp2.png)
 
-El modelo de datos de Nidoo muestra como se maneja la información del sistema, donde se tienen usuarios como oferentes, clientes y ayudantes. Las reservas se manejan como una entidad a parte donde cada reserva tiene asociadao un cliente, un parqueadero y un vehículo.
+El modelo de datos de Nidoo muestra como se maneja la información del sistema, donde se tienen usuarios como oferentes, clientes y ayudantes. Las reservas se manejan como una entidad a parte donde cada reserva tiene asociadao un cliente, un parqueadero y un vehículo. Adicionalmente, se realizó la implementación del manejo de hilos de ejecución para realizar paralelismo a nivel de software.
 
 
 ## Diagrama de flujo Nidoo
