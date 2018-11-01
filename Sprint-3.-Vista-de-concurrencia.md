@@ -1,0 +1,1 @@
+Modelos de la vista de concurrencia.
