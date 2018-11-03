@@ -8,4 +8,4 @@
 ## Puntos de sensibilidad.
 los puntos de sensibilidad en relación a las tacticas seleccionadas son:
 
-Utilizar Hardware con alta disponibilidad, cluster y balanceadores de carga. y un Diseño de arquitectura que contemple fallas. el primero ya ha sido experimentado para disminuir incertidumbre en atributos de latencia y escalabilidad, sin embargo para disponibilidad se debe garantizar que esta táctica satisface los ASR. en cuando a las Diseño para fallar también se debe reducir la incertidumbre realizando un experimento.
+Utilizar Hardware con alta disponibilidad, cluster y balanceadores de carga y un Diseño de arquitectura que contemple fallas. el primero ya ha sido experimentado para disminuir incertidumbre en atributos de latencia y escalabilidad, sin embargo para el atributo de disponibilidad se debe garantizar que esta táctica satisface los ASR's relacionados. en cuanto a la táctica Diseño para fallar también se debe reducir la incertidumbre realizando un experimento.
