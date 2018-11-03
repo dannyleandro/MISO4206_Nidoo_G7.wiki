@@ -1,5 +1,5 @@
 ## Tacticas seleccionadas.
-**Utilizar Hardware con alta disponibilidad, Clusters y balanceadores de carga.**  Nos permite mejorar las probabilidades de indisponibilidad. 
+**Utilizar Hardware con alta disponibilidad, Clusters y balanceadores de carga.**  Nos permite mejorar las probabilidades de indisponibilidad. hacer uso de una infraestructuras con proveedores que garanticen altos niveles de disponibilidad. contar con múltiples instancias en los componente de aplicación. finalmente, apoyandose de balanceadores que permitirán, que no solo en momentos de trafico denso de peticiones el poder gestionar solicitudes, sino que también en momentos de falla de una de las instancias (nodos) el sistema siga disponible. 
 
 **Log de Transacciones.** Nos permite garantizar un estado del sistema sobre el cual poder reconstruir.
 
