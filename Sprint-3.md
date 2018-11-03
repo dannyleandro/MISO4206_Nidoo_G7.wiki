@@ -23,4 +23,4 @@ Para el sprint 3, el atributo de calidad que se priorizó fue el de Disponibilid
 + El análisis de los aspectos que han funcionado y no en el equipo, se encuentran [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Trabajo-en-equipo)
 
 ### Video explicativo:
-+ Video explicativo del sprint 2, se encuentra [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Video-Explicaci%C3%B3n)
++ Video explicativo del sprint 3, se encuentra [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Video-Explicaci%C3%B3n)
