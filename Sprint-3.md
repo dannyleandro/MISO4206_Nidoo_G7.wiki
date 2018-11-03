@@ -4,6 +4,7 @@ Para el sprint 3, el atributo de calidad que se priorizó fue el de Disponibilid
 
 **ASR05** - Como cliente cuando seleccione la opción de reservar parqueadero quiero recibir una respuesta exitosa dado que el sistema opera normalmente para poder hacer uso del espacio, esto debe suceder el 99,99% de las veces.
 
+**ASR13** – como CEO cuando un usuario ingrese a la página quiero que pueda ver el mapa exitosamente dado que el sistema opera normalmente esto debe suceder en menos de 2 segundos.
 ### Puntos de sensibilidad de la arquitectura:
 + Las decisiones críticas de diseño las puede encontrar [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Decisiones-Cr%C3%ADticas-de-Dise%C3%B1o-(puntos-de-sensibilidad))
 
