@@ -1,6 +1,11 @@
 ## Tacticas seleccionadas.
 **Utilizar Hardware con alta disponibilidad, Clusters y balanceadores de carga.**  Nos permite mejorar las probabilidades de indisponibilidad. 
+
 **Log de Transacciones.** Nos permite garantizar un estado del sistema sobre el cual poder reconstruir.
+
 **Diseñar para fallar.** Dado que siempre existirán probabilidades de falla y en cualquier momento sucederá,  se debe preparar el sistema para que reaccione de la manera menos traumática (fallar con gracia), teniendo un backlog de fallas conocidas y fallas ya ocurridas, así como también algunas acciones a tomar que ayuden al sistema a recuperarse. 
 
 ## Puntos de sensibilidad.
+los puntos de sensibilidad en relación a las tacticas seleccionadas son:
+
+Utilizar Hardware con alta disponibilidad, cluster y balanceadores de carga. y un Diseño de arquitectura que contemple fallas. el primero ya ha sido experimentado para disminuir incertidumbre en atributos de latencia y escalabilidad, sin embargo para disponibilidad se debe garantizar que esta táctica satisface los ASR. en cuando a las Diseño para fallar también se debe reducir la incertidumbre realizando un experimento.
