@@ -1,4 +1,4 @@
-Modelo de procesos
+**Modelo de procesos**
 
 Este modelo muestra el proceso cuando se ejecuta por parte del usuario la reserva de un parqueadero en Nidoo, el cual se ejecuta a través de un hilo, permitiendo en tiempo de ejecución lanzar varias peticiones independiente al mismo proceso, este proceso se encarga de realizar la reserva y notificar la confirmación de la misma.
 
