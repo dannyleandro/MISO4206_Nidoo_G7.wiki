@@ -9,4 +9,5 @@ para la experimentación se ha configurado AWS Elastic Load Balancer‎ para ges
 El prototipo de Nidoo para realizar las validaciones de los atributos de calidad es una aplicación web desarrollada en python con el framework web Django. también se hace uso de bases de datos transaccionales sobre el motor de PostgresSQL.
 
 ### Resultados de los experimentos
+para la realización del experimento, recordemos que se aplicó la tactica de **Utilizar Hardware con alta disponibilidad, Clusters y balanceadores de carga.**  y para ello se implementó un Elastic Load Balancing y Replicas de lecturas Relational Database Services (RDS) del proveedor de AWS. 
 ### Análisis de los resultados y el impacto en la arquitectura
