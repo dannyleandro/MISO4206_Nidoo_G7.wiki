@@ -1,11 +1,7 @@
 ## ¿Qué aspectos han funcionado en el grupo de trabajo?
-El desarrollo de las actividades para el sprint ha evidenciado un trabajo colaborativo y cooperativo entre los integrantes del grupo. 
-
-La coordinación para el cumplimiento de los objetivos propuestos para el sprint. 
-
-La motivación grupal para el desarrollo de las actividades, sobreponiéndose a dificultades de tiempo.
+El desarrollo de las actividades para el sprint 3 ha evidenciado el desarrollo progresivo de conocimientos y experiencias para resolver los desafíos relacionados al atributo de calidad. el equipo de trabajo ha unido esfuerzos de cooperar para el desarrollo de las actividades. 
 
 ## ¿Qué aspectos no han funcionado en el grupo de trabajo?
-La eficiencia en el desarrollo de las actividades no ha funcionado. Se completan las actividades y se cumplen con las responsabilidades de manera efectiva, pero han ocurrido retrasos y demoras significativas.
+nuevamente se evidencia retrasos en el cumplimiento de las actividades; la adecuada asignación de tiempos y horarios de trabajo es una falencia identificada que se está reflejando en los tiempos de entrega
 ## Planes de mejora
 Mejorar los tiempos en el cumplimiento de las actividades relacionadas a un sprint. 
