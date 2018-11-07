@@ -16,13 +16,13 @@ Para la realización del experimento, recordemos que se aplicó la tactica de **
 
 En los experimentos se enviaron peticiones http de lectura por 5 minutos, primero se enviaron sin modificación alguna en la infraestructura para tener un punto de comparación:
 
-![Tabla exp inicial](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20inicial.png)
+![Tabla exp inicial](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%203/Experimentacion/Experimento%20inicial.png)
 Tabla 1. Estos son los resultados resumidos.   
 
-![graf1 exp inicial](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20inicial%20Graf1.png)
+![graf1 exp inicial](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%203/Experimentacion/Experimento%20inicial%20Graf1.png)
 Gráfica 1. Esta es la gráfica de los tiempos de respuesta.
 
-![graf2 exp inicial](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20inicial%20Graf2.png)
+![graf2 exp inicial](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%203/Experimentacion/Experimento%20inicial%20Graf2.png)
 Gráfica 2. Esta es la gráfica que resume los estados de las peticiones enviadas.
 
 ### Experimento sacando de línea uno de los nodos de app.
@@ -30,17 +30,17 @@ Gráfica 2. Esta es la gráfica que resume los estados de las peticiones enviada
 En este experimento se inició con la arquitectura normal, pero cuando se cumplió el primer minuto se bajó el uno de las instancias de aplicación dejando una funcionando y la otra fuera de línea; cuando se cumplió el segundo minuto se dejaron nuevamente ambas funcionando; Al 3er minuto se bajó la instancia que no se había bajado antes; al 4to minuto se dejaron ambas atendiendo peticiones hasta el final. A continuación podemos ver los resultados:
 
 
-![Tabla exp 1](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20una%20instancia%20abajo.png)
+![Tabla exp 1](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%203/Experimentacion/Experimento%20una%20instancia%20abajo.png)
 Tabla 2. Estos son los resultados resumidos.   
 En esta tabla podemos ver que la elección de nuestra táctica fue la adecuada porque la aplicación siguió disponible y el balanceador de carga hizo su trabajo. Lo que podemos decir es que obviamente los tiempos de respuesta subieron pero el servicio estuvo disponible todo el tiempo durante el experimento; se puede ver que no hay errores en las peticiones realizadas.
 
-![graf1 exp 1](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20una%20inst%20abajo%20Graf1.png)
+![graf1 exp 1](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%203/Experimentacion/Experimento%20una%20inst%20abajo%20Graf1.png)
 Gráfica 3. Esta es la gráfica de los tiempos de respuesta.
 
 Ahora, en esta gráfica se puede ver más claro el incremento del tiempo de respuesta de las peticiones pero dicho tiempo sigue estando dentro de los estándares normales.
 
 
-![graf2 exp 1](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20una%20inst%20abajo%20Graf2.png)
+![graf2 exp 1](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%203/Experimentacion/Experimento%20una%20inst%20abajo%20Graf2.png)
 Gráfica 4. Esta es la gráfica que resume los estados de las peticiones enviadas.
 
 En esta otra gráfica nos muestra que el promedio de las respuestas subió, así como la desviación estándar.
@@ -50,17 +50,17 @@ En esta otra gráfica nos muestra que el promedio de las respuestas subió, así
 En este experimento se inició con la arquitectura normal, pero cuando se cumplió el minuto 2:30, que es la mitad del experimento, se cortó la comunicación entre los servidores de la aplicación y la base de datos principal. A continuación podemos ver los resultados:
 
 
-![Tabla exp 2](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20bd%20abajo.png)
+![Tabla exp 2](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%203/Experimentacion/Experimento%20bd%20abajo.png)
 Tabla 3. Estos son los resultados resumidos.  
 
 En esta tabla podemos ver que la elección de nuestra táctica fue la adecuada por un momento, pero después de un tiempo las peticiones empezaron a fallar, según nuestro análisis, a causa de la capacidad de procesamiento de la base de datos de réplica, cuando la base de datos emergente respondió vimos un comportamiento normal en las peticiones hasta que la instacia no logró suplir la demanda de recursos.
 
-![graf1 exp 2](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20bd%20abajo%20Graf1.png)
+![graf1 exp 2](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%203/Experimentacion/Experimento%20bd%20abajo%20Graf1.png)
 Gráfica 6. Esta es la gráfica de los tiempos de respuesta.
 
 En esta gráfica se hace más evidente los errores presentados al final cuando la base de datos de réplica no dió abasto para las peticiones enviadas.
 
-![graf2 exp 2](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20bd%20abajo%20Graf2.png)
+![graf2 exp 2](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%203/Experimentacion/Experimento%20bd%20abajo%20Graf2.png)
 Gráfica 6. Esta es la gráfica que resume los estados de las peticiones enviadas.
 
 En esta otra gráfica nos muestra que el promedio de las respuestas subió, y el incremento de la desviación estándar se hizo más evidente debido a la diferencia en los tiempos de las muestras.
