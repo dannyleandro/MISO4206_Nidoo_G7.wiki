@@ -16,9 +16,9 @@ Primero se enviaron peticiones http de lectura por 5 minutos, primero se enviaro
 ![Tabla exp inicial](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20inicial.png)
 Estos son los resultados resumidos.   
     
-   
+###
 
-
+###
 
 ![graf1 exp inicial](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20inicial%20Graf1.png)
 Esta es la gráfica de los tiempos de respuesta.
