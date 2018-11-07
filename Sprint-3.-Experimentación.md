@@ -1,17 +1,20 @@
 ### Diseño del experimento
 
-el experimento que se realizó durante el sprint 3 tiene el objetivo de disminuir la incertidumbre sobre los puntos de sensibilidad en relación a las tácticas aplicadas a la arquitectura del sistema de Nidoo para favorecer el atributo de calidad. el experimento busca ver el comportamiento del sistema en respuesta a fallas en el sistema. se simularán fallas en los componentes del sistema, particularmente en alguna de las instancias de la aplicación y en el componente de base de datos. y ver como el sistema debe responder ante estas situaciones. 
+El experimento que se realizó durante el sprint 3 tiene el objetivo de disminuir la incertidumbre sobre los puntos de sensibilidad en relación a las tácticas aplicadas a la arquitectura del sistema de Nidoo para favorecer la disponibilidad. El experimento busca ver el comportamiento del sistema en respuesta a fallas en el sistema. Se simularán fallas en los componentes del sistema, particularmente en alguna de las instancias de la aplicación y en el componente de base de datos. y ver como el sistema debe responder ante estas situaciones.
+ 
 ### Herramientas utilizadas para la experimentación
-para la experimentación se ha configurado AWS Elastic Load Balancer‎ para gestionar el uso de los componentes de aplicación (servidores de aplicaciones) y también se ha utilizado el sistema replicas de base de datos de Amazon RDS para habilitar replicas de lecturas que permitirán tener disponible pasivamente los datos para soportar eventos de fallas en el entorno de datos. 
+
+Para la experimentación se ha configurado AWS Elastic Load Balancer‎ para gestionar el uso de los componentes de aplicación (servidores de aplicaciones) y también se ha utilizado el sistema replicas de base de datos de Amazon RDS para habilitar replicas de lecturas que permitirán tener disponible pasivamente los datos para soportar eventos de fallas en el entorno de datos. 
  
 ### Código desarrollado y la infraestructura utilizada para la ejecución de los experimentos
 
 El prototipo de Nidoo para realizar las validaciones de los atributos de calidad es una aplicación web desarrollada en python con el framework web Django. también se hace uso de bases de datos transaccionales sobre el motor de PostgresSQL.
 
 ### Resultados de los experimentos
-para la realización del experimento, recordemos que se aplicó la tactica de **Utilizar Hardware con alta disponibilidad, Clusters y balanceadores de carga.**  y para ello se implementó un Elastic Load Balancing y Replicas de lecturas Relational Database Services (RDS) del proveedor de AWS. 
 
-Primero se enviaron peticiones http de lectura por 5 minutos, primero se enviaron sin modificación alguna para tener un punto de comparación:
+Para la realización del experimento, recordemos que se aplicó la tactica de **Utilizar Hardware con alta disponibilidad, Clusters y balanceadores de carga.**  y para ello se implementó un Elastic Load Balancing y Réplicas de lecturas Relational Database Services (RDS) del proveedor de AWS. 
+
+En los experimentos se enviaron peticiones http de lectura por 5 minutos, primero se enviaron sin modificación alguna en la infraestructura para tener un punto de comparación:
 
 ![Tabla exp inicial](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20inicial.png)
 Tabla 1. Estos son los resultados resumidos.   
@@ -63,3 +66,5 @@ Gráfica 6. Esta es la gráfica que resume los estados de las peticiones enviada
 En esta otra gráfica nos muestra que el promedio de las respuestas subió, y el incremento de la desviación estándar se hizo más evidente debido a la diferencia en los tiempos de las muestras.
 
 ### Análisis de los resultados y el impacto en la arquitectura
+
+Respecto a los resultados obtenidos podemos concluir que se eligieron las tácticas adecuadas pues las fallas ocasionadas intencionalmente fueron enmascaradas exitosamente en la mayoría de los casos, sin embargo, se encontró que se debe invertir más de lo que nuestro presupuesto nos permitió en las instancias de la base de datos para poder llegar a los objetivos trazados. Repecto a las decisiones sobre la arquitectura es implementar otra réplica de la base de datos y se debe escalar verticalmente dichas instancias. 
