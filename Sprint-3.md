@@ -2,7 +2,7 @@
 ## Identificación de ASR
 Para el sprint 3, el atributo de calidad que se priorizó fue el de Disponibilidad, de acuerdo a eso se tienen los siguientes ASRs que se van a implementar en este sprint, en el siguiente orden de prioridad:
 
-**ASR05** - Como cliente cuando seleccione la opción de reservar parqueadero quiero recibir una respuesta exitosa dado que el sistema opera normalmente para poder hacer uso del espacio, esto debe suceder el 99,99% de las veces.
+**ASR23** - Como cliente cuando seleccione la ver el estado de los parqueaderos quiero ver el detalle del parqueadero dado que el sistema opera normalmente para poder hacer uso del espacio, esto debe suceder el 99,99% de las veces.
 
 **ASR13** – como CEO cuando un usuario ingrese a la página quiero que pueda buscar parqueaderos disponibles en el mapa, dado que el sistema opera normalmente esto debe suceder el 99,99% de las veces.
 
