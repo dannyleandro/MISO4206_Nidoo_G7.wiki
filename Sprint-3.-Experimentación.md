@@ -10,4 +10,9 @@ El prototipo de Nidoo para realizar las validaciones de los atributos de calidad
 
 ### Resultados de los experimentos
 para la realización del experimento, recordemos que se aplicó la tactica de **Utilizar Hardware con alta disponibilidad, Clusters y balanceadores de carga.**  y para ello se implementó un Elastic Load Balancing y Replicas de lecturas Relational Database Services (RDS) del proveedor de AWS. 
+
+Primero se enviaron peticiones http de lectura por 5 minutos, primero se enviaron sin modificación alguna para tener un punto de comparación:
+
+[tabla inicial](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20inicial.png)!
+
 ### Análisis de los resultados y el impacto en la arquitectura
