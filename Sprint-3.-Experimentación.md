@@ -14,7 +14,11 @@ para la realización del experimento, recordemos que se aplicó la tactica de **
 Primero se enviaron peticiones http de lectura por 5 minutos, primero se enviaron sin modificación alguna para tener un punto de comparación:
 
 ![Tabla exp inicial](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20inicial.png)
-Estos son los resultados resumidos.
+Estos son los resultados resumidos.   
+    
+   
+
+
 
 ![graf1 exp inicial](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%202/Experimentacion/Experimento%20inicial%20Graf1.png)
 Esta es la gráfica de los tiempos de respuesta.
