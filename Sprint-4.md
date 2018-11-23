@@ -8,10 +8,10 @@ Para el sprint 4, el atributo de calidad que se priorizó fue el de Seguridad, d
 
 ### Estilos y tácticas:
 + Los estilos y tácticas de la arquitectura explicados desde las diferentes vistas los puede encontrar en cada vista:
-  + [Vista Funcional](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Vista-funcional)
+  + [Vista Funcional](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-4.-Vista-funcional)
   + [Vista de Despliegue](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-4.-Vista-de-despliegue)
   + [Vista de Concurrencia](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-4.-Vista-de-concurrencia)
-  + [Vista de Información](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Vista-de-informaci%C3%B3n)
+  + [Vista de Información](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-4.-Vista-de-informaci%C3%B3n)
 
 ### Experimentación:
 + Los diseños y resultados de la experimentación realizada durante el sprint las puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-4.-Experimentaci%C3%B3n)
