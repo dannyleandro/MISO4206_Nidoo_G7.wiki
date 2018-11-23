@@ -1,1 +1,23 @@
-Pronto...
+
+## Identificación de ASR
+Para el sprint 4, el atributo de calidad que se priorizó fue el de Seguridad, de acuerdo a eso se tienen los siguientes ASRs que se van a implementar en este sprint, en el siguiente orden de prioridad:
+
+
+### Puntos de sensibilidad de la arquitectura:
++ Las decisiones críticas de diseño las puede encontrar [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Decisiones-Cr%C3%ADticas-de-Dise%C3%B1o-(puntos-de-sensibilidad))
+
+### Estilos y tácticas:
++ Los estilos y tácticas de la arquitectura explicados desde las diferentes vistas los puede encontrar en cada vista:
+  + [Vista Funcional](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Vista-funcional)
+  + [Vista de Despliegue](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Vista-de-despliegue)
+  + [Vista de Concurrencia](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Vista-de-concurrencia)
+  + [Vista de Información](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Vista-de-informaci%C3%B3n)
+
+### Experimentación:
++ Los diseños y resultados de la experimentación realizada durante el sprint las puede ver [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Experimentaci%C3%B3n)
+
+### Sobre los aspectos y compromisos del equipo:
++ El análisis de los aspectos que han funcionado y no en el equipo, se encuentran [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Trabajo-en-equipo)
+
+### Video explicativo:
++ Video explicativo del sprint 4, se encuentra [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-3.-Video-Explicaci%C3%B3n)
