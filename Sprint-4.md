@@ -2,6 +2,12 @@
 ## Identificación de ASR
 Para el sprint 4, el atributo de calidad que se priorizó fue el de Seguridad, de acuerdo a eso se tienen los siguientes ASRs que se van a implementar en este sprint, en el siguiente orden de prioridad:
 
+* ASR12 - Como CTO quiero que, cuando el sistema esté operando normalmente, todas las peticiones deben transportarse de manera segura.
+
+* ASR01 - Como oferente deberé recibir los pagos electrónicos por el arrendamiento del parqueadero cuando el sistema esté siendo atacado sin que mis datos sean comprometidos.
+
+* ASR08 - Como solicitante, podré realizar mis pagos cuando el sistema esté operado normalmente sin que mis datos sean comprometidos.
+
 
 ### Puntos de sensibilidad de la arquitectura:
 + Las decisiones críticas de diseño las puede encontrar [aquí.](https://github.com/dannyleandro/MISO4206_Nidoo_G7/wiki/Sprint-4.-Decisiones-Cr%C3%ADticas-de-Dise%C3%B1o-(puntos-de-sensibilidad))
