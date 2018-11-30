@@ -1,14 +1,13 @@
 # Vista de Despliegue
 
-## Modelo tipo módulo
+Con este modelo queremos resaltar la arquitectura de seguridad que hemos venido trabajando desde el Sprint1, el cual tiene ciertos valores rescatables:
 
-los siguientes modelos fueron modificados de tal manera que la implementación de tacticas para favorecer la seguridad se vean reflejadas en ellos. (Complementar)(Actualizar Modelos)
+* Al contar con la infraestructura y servicios, provisionamos una VPC (o VLAN) que nos permite aislar nuestro ambiente de despliegue del exterior.
+* Además, configurar unos Security Groups, que son las reglas que configuran las reglas del Firewall del sistema; dándole acceso al exterior hasta el LoadBalancer y luego de éste, acceso a nuestra LAN.
+* A parte de haber agregado configuraciones al LoadBalancer (que también es un servidor de aplicaciones) para favorecer los demás atributos de calidad, es posible agregarle configuraciones como: mitigar ataques DDoS, instalar certificados SSL, blacklists, etc.
 
-![Despliegue módulo](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%203/Deploy_module_sprint3.png)
 
+![](https://raw.githubusercontent.com/dannyleandro/MISO4206_Nidoo_G7/master/Documentacion/Otros/deployment_info.png)
 
-## Modelo asignación
-
-![Asignación](https://github.com/dannyleandro/MISO4206_Nidoo_G7/blob/master/Documentacion/Sprint%203/deployment_sp3.png)
 
 
